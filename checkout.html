@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Checkout | Big Bags</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrapper">
+        <a class="logo" href="index.html">Big <span>Bags</span></a>
+        <nav class="nav-links">
+          <a data-nav href="index.html">Home</a>
+          <a data-nav href="shop.html">Shop</a>
+          <a data-nav href="about.html">About</a>
+          <a data-nav href="contact.html">Contact</a>
+          <a data-nav href="location.html">Location</a>
+          <a data-nav href="cart.html">Cart <span data-cart-count class="cart-badge">0</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrapper checkout-layout">
+        <form class="panel" data-checkout-form>
+          <h1 data-i18n="checkout.title">Checkout</h1>
+          <p class="small" data-i18n="checkout.flow">Cash on delivery / in-store confirmation flow.</p>
+
+          <label class="label" for="fullName" data-i18n="checkout.fullName">Full name</label>
+          <input id="fullName" name="fullName" required />
+
+          <label class="label" for="email" data-i18n="checkout.email">Email</label>
+          <input id="email" name="email" type="email" required />
+
+          <label class="label" for="phone" data-i18n="checkout.phone">Phone</label>
+          <input id="phone" name="phone" required />
+
+          <label class="label" for="address" data-i18n="checkout.address">Address</label>
+          <input id="address" name="address" required />
+
+          <label class="label" for="city" data-i18n="checkout.city">City</label>
+          <input id="city" name="city" required />
+
+          <label class="label" for="zip" data-i18n="checkout.zip">Postal code</label>
+          <input id="zip" name="zip" required />
+
+          <label class="label" for="notes" data-i18n="checkout.notes">Delivery notes (optional)</label>
+          <textarea id="notes" name="notes" rows="3"></textarea>
+
+          <button class="btn btn-primary" type="submit" data-i18n="checkout.placeOrder">Place Order</button>
+        </form>
+
+        <aside class="panel">
+          <h2 data-i18n="checkout.review">Order Review</h2>
+          <ul data-checkout-lines class="meta-list"></ul>
+          <p class="price-row"><span data-i18n="checkout.total">Total</span><strong data-checkout-total>0.00 BGN</strong></p>
+          <p class="small" data-i18n="checkout.agree">By placing an order you agree to contact confirmation from Big Bags Burgas.</p>
+        </aside>
+      </div>
+    </section>
+
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/checkout.js"></script>
+  </body>
+</html>

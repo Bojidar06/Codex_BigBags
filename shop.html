@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Shop | Big Bags</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrapper">
+        <a class="logo" href="index.html">Big <span>Bags</span></a>
+        <nav class="nav-links">
+          <a data-nav href="index.html">Home</a>
+          <a data-nav href="shop.html">Shop</a>
+          <a data-nav href="about.html">About</a>
+          <a data-nav href="contact.html">Contact</a>
+          <a data-nav href="location.html">Location</a>
+          <a data-nav href="cart.html">Cart <span data-cart-count class="cart-badge">0</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrapper">
+        <div class="section-head">
+          <div>
+            <h1 data-i18n="shop.title">Shop Collection</h1>
+            <p data-i18n="shop.sub">Suitcases, bags, wallets, backpack and accessories.</p>
+          </div>
+        </div>
+
+        <div class="filters panel reveal filters-advanced">
+          <div>
+            <label class="label" for="search" data-i18n="shop.searchLabel">Search products</label>
+            <input id="search" data-filter-search type="search" data-i18n-placeholder="shop.searchPlaceholder" placeholder="Search by name or feature" />
+          </div>
+          <div>
+            <label class="label" for="category" data-i18n="shop.categoryLabel">Category</label>
+            <select id="category" data-filter-category></select>
+          </div>
+          <div>
+            <label class="label" for="segment" data-i18n="shop.segmentLabel">Segment</label>
+            <select id="segment" data-filter-segment></select>
+          </div>
+          <div>
+            <label class="label" for="size" data-i18n="shop.sizeLabel">Size</label>
+            <select id="size" data-filter-size></select>
+          </div>
+        </div>
+
+        <div class="card-grid" data-shop-grid></div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrapper small" data-i18n="shop.footer">Need help choosing? Call Big Bags Burgas support.</div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/shop.js"></script>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Store Location | Big Bags</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrapper">
+        <a class="logo" href="index.html">Big <span>Bags</span></a>
+        <nav class="nav-links">
+          <a data-nav href="index.html">Home</a>
+          <a data-nav href="shop.html">Shop</a>
+          <a data-nav href="about.html">About</a>
+          <a data-nav href="contact.html">Contact</a>
+          <a data-nav href="location.html">Location</a>
+          <a data-nav href="cart.html">Cart <span data-cart-count class="cart-badge">0</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrapper">
+        <div class="section-head">
+          <div>
+            <h1 data-i18n="location.title">Visit Our Store in Burgas</h1>
+            <p data-i18n="location.desc">Easy to reach in the city center with nearby parking and public transport access.</p>
+          </div>
+        </div>
+
+        <div class="map-box reveal">
+          <iframe
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Burgas%20center%20Bulgaria&output=embed"
+            title="Big Bags Store Location"
+          ></iframe>
+        </div>
+
+        <div class="panel reveal" style="margin-top: 1rem;">
+          <h3 data-i18n="location.storeDetails">Store Details</h3>
+          <p><strong data-i18n="contact.address">Address</strong>: 6 Aleksandrovska St, Burgas, Bulgaria</p>
+          <p><strong data-i18n="contact.phone">Phone</strong>: +359 56 123 987</p>
+          <p><strong data-i18n="contact.email">Email</strong>: hello@bigbags.bg</p>
+        </div>
+      </div>
+    </section>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

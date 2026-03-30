@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact | Big Bags</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrapper">
+        <a class="logo" href="index.html">Big <span>Bags</span></a>
+        <nav class="nav-links">
+          <a data-nav href="index.html">Home</a>
+          <a data-nav href="shop.html">Shop</a>
+          <a data-nav href="about.html">About</a>
+          <a data-nav href="contact.html">Contact</a>
+          <a data-nav href="location.html">Location</a>
+          <a data-nav href="cart.html">Cart <span data-cart-count class="cart-badge">0</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrapper contact-layout">
+        <div class="panel reveal">
+          <h1 data-i18n="contact.title">Contact Big Bags</h1>
+          <p data-i18n="contact.desc">For orders, product questions or delivery support, use the details below.</p>
+          <p><strong data-i18n="contact.phone">Phone</strong>: +359 56 123 987</p>
+          <p><strong data-i18n="contact.email">Email</strong>: hello@bigbags.bg</p>
+          <p><strong data-i18n="contact.address">Address</strong>: 6 Aleksandrovska St, Burgas, Bulgaria</p>
+          <p><strong data-i18n="contact.hours">Working Hours</strong>: <span data-i18n="contact.hoursVal">Monday - Saturday, 10:00 - 19:00</span></p>
+        </div>
+
+        <form class="panel reveal" data-contact-form>
+          <h2 data-i18n="contact.quick">Quick Message</h2>
+          <label class="label" for="name" data-i18n="contact.name">Name</label>
+          <input id="name" required />
+
+          <label class="label" for="mail" data-i18n="contact.email">Email</label>
+          <input id="mail" type="email" required />
+
+          <label class="label" for="msg" data-i18n="contact.message">Message</label>
+          <textarea id="msg" rows="5" required></textarea>
+
+          <button class="btn btn-primary" type="submit" data-i18n="contact.send">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/contact.js"></script>
+  </body>
+</html>

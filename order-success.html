@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Order Confirmed | Big Bags</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrapper">
+        <a class="logo" href="index.html">Big <span>Bags</span></a>
+        <nav class="nav-links">
+          <a data-nav href="index.html">Home</a>
+          <a data-nav href="shop.html">Shop</a>
+          <a data-nav href="about.html">About</a>
+          <a data-nav href="contact.html">Contact</a>
+          <a data-nav href="location.html">Location</a>
+          <a data-nav href="cart.html">Cart <span data-cart-count class="cart-badge">0</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrapper" data-order-success></div>
+    </section>
+
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/order-success.js"></script>
+  </body>
+</html>

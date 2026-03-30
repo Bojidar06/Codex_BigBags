@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Big Bags | Premium Travel Gear in Burgas</title>
+    <meta
+      name="description"
+      content="Big Bags e-commerce store in Burgas. Shop premium suitcases, bags, wallets, covers and backpacks."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrapper">
+        <a class="logo" href="index.html">Big <span>Bags</span></a>
+        <nav class="nav-links">
+          <a data-nav href="index.html">Home</a>
+          <a data-nav href="shop.html">Shop</a>
+          <a data-nav href="about.html">About</a>
+          <a data-nav href="contact.html">Contact</a>
+          <a data-nav href="location.html">Location</a>
+          <a data-nav href="cart.html">Cart <span data-cart-count class="cart-badge">0</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="wrapper hero-grid">
+        <div class="reveal">
+          <h1 data-i18n="home.title">Travel Better with the New Big Bags Collection</h1>
+          <p class="hero-copy" data-i18n="home.copy">
+            Premium luggage, backpacks and travel accessories from Burgas. Built for movement, designed for style, and optimized for modern trips.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="shop.html" data-i18n="home.shopCollection">Shop Collection</a>
+            <a class="btn btn-ghost" href="about.html" data-i18n="home.whyBigBags">Why Big Bags</a>
+          </div>
+        </div>
+        <div class="parallax-stage reveal" data-parallax>
+          <div class="layer bg" data-speed="0.2"></div>
+          <div class="layer mid" data-speed="0.45"></div>
+          <div class="layer front" data-speed="0.7"></div>
+          <div class="layer glow" data-speed="0.9"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrapper">
+        <div class="stat-strip reveal">
+          <div class="stat"><strong>24h</strong><p data-i18n="home.stats24h">Fast order processing</p></div>
+          <div class="stat"><strong>2 Years</strong><p data-i18n="home.statsWarranty">Warranty on selected suitcases</p></div>
+          <div class="stat"><strong>Free Shipping</strong><p data-i18n="home.statsShipping">For orders above 180 BGN</p></div>
+          <div class="stat"><strong>Burgas Store</strong><p data-i18n="home.statsStore">Try products in person</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrapper">
+        <div class="section-head reveal">
+          <div>
+            <h2 data-i18n="home.featuredTitle">Featured Products</h2>
+            <p data-i18n="home.featuredSub">Bestsellers selected from our top travel essentials.</p>
+          </div>
+          <a class="btn btn-ghost" href="shop.html" data-i18n="home.seeAll">See All</a>
+        </div>
+        <div class="card-grid" data-featured-grid></div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrapper small" data-i18n="home.footer">Big Bags Burgas | Premium luggage and travel accessories</div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/home.js"></script>
+  </body>
+</html>
